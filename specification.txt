@@ -1,0 +1,3 @@
+HTML tags: h1, h2, h3, h4,
+CSS: background-color, color, text-align, font-family, font-size
+I used javascript for the button and bootstrap for the accordion
